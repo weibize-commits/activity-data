@@ -1,0 +1,6 @@
+measure,task_count,eligible_tasks
+Correct first choice,159,186
+Correct first placement,175,187
+Completed with standard cues only,109,190
+Completed,186,190
+First choice and first placement differed in accuracy,37,185
